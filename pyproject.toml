@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mva-retcon"
+version = "0.1.0"
+description = "Millennium Vector Attention (MVA) and Weight-Shared Dual-Stream Retcon Layers with O(T) Triton FlashAttention-2 kernels."
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Joseph Jones"}]
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.4.0",
+    "triton>=3.0.0",
+]
